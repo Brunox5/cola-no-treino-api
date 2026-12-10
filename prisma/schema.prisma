@@ -1,0 +1,292 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id                       String            @id
+  workoutPlans             WorkoutPlan[]
+  name                     String
+  email                    String
+  emailVerified            Boolean           @default(false)
+  image                    String?
+  createdAt                DateTime          @default(now())
+  updatedAt                DateTime          @updatedAt
+  sessions                 Session[]
+  accounts                 Account[]
+  weightInGrams            Int?
+  heightInCentimeters      Int?
+  age                      Int?
+  bodyFatPercentage        Int? // 100 representa 100% 
+  experienceLevel          ExperienceLevel?
+  trainingGoal             TrainingGoal?
+  goalFocus                String?
+  trainingDaysPerWeek      Int?
+  sessionDurationInMinutes Int?
+  trainingLocation         TrainingLocation?
+  injuries                 BodyRegion[]      @default([])
+  onboardingCompletedAt    DateTime?         @db.Timestamptz()
+
+  @@unique([email])
+  @@map("user")
+}
+
+model WorkoutPlan {
+  id              String           @id @default(uuid())
+  name            String
+  userId          String
+  user            User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  workoutDays     WorkoutDay[]
+  isActive        Boolean          @default(true)
+  startsAt        DateTime         @default(now()) @db.Timestamptz()
+  durationInWeeks Int              @default(4)
+  trainingGoal    TrainingGoal?
+  experienceLevel ExperienceLevel?
+  createdAt       DateTime         @default(now()) @db.Timestamptz()
+  updatedAt       DateTime         @updatedAt @db.Timestamptz()
+}
+
+enum ExperienceLevel {
+  BEGINNER
+  INTERMEDIATE
+  ADVANCED
+}
+
+enum TrainingGoal {
+  HYPERTROPHY
+  MOBILITY
+  WEIGHT_LOSS
+  REHABILITATION
+  PERFORMANCE
+}
+
+enum TrainingLocation {
+  GYM
+  HOME_EQUIPMENT
+  BODYWEIGHT
+}
+
+enum BodyRegion {
+  NECK
+  SHOULDER
+  ELBOW
+  WRIST
+  LOWER_BACK
+  HIP
+  KNEE
+  ANKLE
+}
+
+enum MuscleGroup {
+  CHEST
+  BACK
+  SHOULDERS
+  BICEPS
+  TRICEPS
+  FOREARMS
+  QUADRICEPS
+  HAMSTRINGS
+  GLUTES
+  ADDUCTORS
+  CALVES
+  CORE
+  FULL_BODY
+}
+
+enum Equipment {
+  BODYWEIGHT
+  DUMBBELL
+  BARBELL
+  KETTLEBELL
+  MACHINE
+  CABLE
+  RESISTANCE_BAND
+  BENCH
+  PULL_UP_BAR
+  MAT
+  JUMP_ROPE
+}
+
+enum ExerciseCategory {
+  STRENGTH
+  CORE
+  MOBILITY
+  STRETCHING
+  CARDIO
+  PLYOMETRIC
+}
+
+enum MovementPattern {
+  SQUAT
+  HINGE
+  LUNGE
+  HORIZONTAL_PUSH
+  VERTICAL_PUSH
+  HORIZONTAL_PULL
+  VERTICAL_PULL
+  ELBOW_FLEXION
+  ELBOW_EXTENSION
+  ISOLATION
+  CORE
+  CARRY
+  LOCOMOTION
+  MOBILITY
+}
+
+enum WorkoutFeeling {
+  HEAVY
+  JUST_RIGHT
+  LIGHT
+}
+
+enum ExerciseResultStatus {
+  DONE
+  FAILED
+}
+
+enum WeekDay {
+  MONDAY
+  TUESDAY
+  WEDNESDAY
+  THURSDAY
+  FRIDAY
+  SATURDAY
+  SUNDAY
+}
+
+model WorkoutDay {
+  id                         String            @id @default(uuid())
+  name                       String
+  workoutPlanId              String
+  workoutPlan                WorkoutPlan       @relation(fields: [workoutPlanId], references: [id], onDelete: Cascade)
+  isRest                     Boolean           @default(false)
+  weekDay                    WeekDay
+  exercises                  WorkoutExercise[]
+  estimatedDurationInSeconds Int
+  coverImageUrl              String?
+  createdAt                  DateTime          @default(now()) @db.Timestamptz()
+  updatedAt                  DateTime          @updatedAt @db.Timestamptz()
+  sessions                   WorkoutSession[]
+}
+
+model WorkoutExercise {
+  id                String                  @id @default(uuid())
+  name              String
+  order             Int
+  workoutDayId      String
+  workoutDay        WorkoutDay              @relation(fields: [workoutDayId], references: [id], onDelete: Cascade)
+  sets              Int
+  reps              Int
+  durationInSeconds Int?
+  restTimeInSeconds Int
+  catalogExerciseId String?
+  catalogExercise   CatalogExercise?        @relation(fields: [catalogExerciseId], references: [id], onDelete: SetNull)
+  results           WorkoutExerciseResult[]
+  createdAt         DateTime                @default(now()) @db.Timestamptz()
+  updatedAt         DateTime                @updatedAt @db.Timestamptz()
+}
+
+model CatalogExercise {
+  id                String            @id
+  name              String
+  description       String
+  instructions      String[]
+  tips              String[]          @default([])
+  videoUrl          String?
+  imageUrl          String?
+  category          ExerciseCategory
+  movementPattern   MovementPattern
+  primaryMuscle     MuscleGroup
+  secondaryMuscles  MuscleGroup[]     @default([])
+  equipment         Equipment[]       @default([])
+  difficulty        ExperienceLevel
+  contraindications BodyRegion[]      @default([])
+  isTimeBased       Boolean           @default(false)
+  workoutExercises  WorkoutExercise[]
+  createdAt         DateTime          @default(now()) @db.Timestamptz()
+  updatedAt         DateTime          @updatedAt @db.Timestamptz()
+
+  @@map("catalog_exercise")
+}
+
+model WorkoutSession {
+  id              String                  @id @default(uuid())
+  workoutDayId    String
+  workoutDay      WorkoutDay              @relation(fields: [workoutDayId], references: [id], onDelete: Cascade)
+  startedAt       DateTime                @db.Timestamptz()
+  completedAt     DateTime?               @db.Timestamptz()
+  feeling         WorkoutFeeling?
+  exerciseResults WorkoutExerciseResult[]
+  createdAt       DateTime                @default(now()) @db.Timestamptz()
+  updatedAt       DateTime                @updatedAt @db.Timestamptz()
+}
+
+model WorkoutExerciseResult {
+  id                String               @id @default(uuid())
+  workoutSessionId  String
+  workoutSession    WorkoutSession       @relation(fields: [workoutSessionId], references: [id], onDelete: Cascade)
+  workoutExerciseId String
+  workoutExercise   WorkoutExercise      @relation(fields: [workoutExerciseId], references: [id], onDelete: Cascade)
+  status            ExerciseResultStatus
+  createdAt         DateTime             @default(now()) @db.Timestamptz()
+
+  @@unique([workoutSessionId, workoutExerciseId])
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([token])
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
