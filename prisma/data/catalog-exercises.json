@@ -1,0 +1,3409 @@
+[
+  {
+    "id": "supino-reto-barra",
+    "name": "Supino reto com barra",
+    "description": "Exercício base para força e volume do peitoral.",
+    "instructions": [
+      "Deite no banco com os olhos abaixo da barra e os pés firmes no chão.",
+      "Segure a barra um pouco mais aberto que a largura dos ombros e tire-a do suporte com os braços estendidos.",
+      "Desça a barra controlando até tocar levemente o meio do peito.",
+      "Empurre a barra de volta até estender os braços."
+    ],
+    "tips": [
+      "Mantenha as escápulas juntas e o peito aberto durante todo o movimento.",
+      "Cotovelos a cerca de 45° do corpo, não totalmente abertos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=pCPyqW60Wuk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Bench_Press_-_Medium_Grip/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BENCH"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "supino-reto-halteres",
+    "name": "Supino reto com halteres",
+    "description": "Variação do supino com mais amplitude e trabalho de estabilização.",
+    "instructions": [
+      "Deite no banco com um halter em cada mão na altura do peito.",
+      "Empurre os halteres para cima até estender os braços, aproximando-os no alto.",
+      "Desça devagar até os halteres ficarem ao lado do peito."
+    ],
+    "tips": [
+      "Não bata os halteres no alto.",
+      "Controle a descida em cerca de 2 segundos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=tDxKGeY-hjQ",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "supino-inclinado-halteres",
+    "name": "Supino inclinado com halteres",
+    "description": "Enfatiza a parte superior do peitoral.",
+    "instructions": [
+      "Ajuste o banco entre 30° e 45° e deite com os halteres na altura do peito.",
+      "Empurre os halteres para cima até estender os braços.",
+      "Desça controlando até sentir o alongamento do peito."
+    ],
+    "tips": [
+      "Inclinação alta demais transfere o trabalho para os ombros."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=rCPwrZkrVVQ",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "TRICEPS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "supino-inclinado-barra",
+    "name": "Supino inclinado com barra",
+    "description": "Trabalha a parte superior do peitoral com mais carga.",
+    "instructions": [
+      "Deite no banco inclinado e segure a barra um pouco mais aberto que os ombros.",
+      "Tire a barra do suporte e desça até a parte alta do peito.",
+      "Empurre de volta até estender os braços."
+    ],
+    "tips": [
+      "Mantenha os pés firmes e o quadril encostado no banco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=TIMRYQKVvDk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Incline_Bench_Press_-_Medium_Grip/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "TRICEPS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BENCH"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "crucifixo-halteres",
+    "name": "Crucifixo reto com halteres",
+    "description": "Isola o peitoral com foco no alongamento.",
+    "instructions": [
+      "Deite no banco com os halteres acima do peito e as palmas viradas uma para a outra.",
+      "Com os cotovelos levemente dobrados, abra os braços em arco até a linha do peito.",
+      "Feche os braços no mesmo arco, como se abraçasse uma árvore."
+    ],
+    "tips": [
+      "Use carga leve: o objetivo é sentir o peito, não levantar muito peso."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ZjIKUMtW37c",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Flyes/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "crossover-polia",
+    "name": "Crossover na polia",
+    "description": "Isolador de peitoral com tensão constante do cabo.",
+    "instructions": [
+      "Fique no centro do crossover segurando as alças das polias altas.",
+      "Dê um passo à frente e incline levemente o tronco.",
+      "Traga as mãos para frente e para baixo até se encontrarem na altura do quadril.",
+      "Volte devagar até sentir o peito alongar."
+    ],
+    "tips": [
+      "Mantenha os cotovelos levemente dobrados e fixos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ifwx2iuv4kA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crossover/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "CABLE"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "peck-deck",
+    "name": "Peck deck (voador)",
+    "description": "Isolador de peitoral guiado pela máquina, ótimo para iniciantes.",
+    "instructions": [
+      "Ajuste o banco para que as alças fiquem na altura do peito.",
+      "Segure as alças com os braços abertos e as costas apoiadas.",
+      "Feche os braços à frente do peito, contraindo o peitoral.",
+      "Volte devagar até a posição inicial."
+    ],
+    "tips": [
+      "Não deixe os braços passarem da linha do corpo na volta."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=yNWQgKorUgo",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butterfly/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "flexao-de-bracos",
+    "name": "Flexão de braços",
+    "description": "Clássico com peso do corpo para peito, ombros e tríceps.",
+    "instructions": [
+      "Apoie as mãos no chão um pouco mais abertas que os ombros, corpo reto da cabeça aos pés.",
+      "Desça o peito em direção ao chão dobrando os cotovelos.",
+      "Empurre o chão até estender os braços."
+    ],
+    "tips": [
+      "Contraia abdômen e glúteos para o quadril não cair.",
+      "Se estiver difícil, faça a versão inclinada."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=pjWhC44qWqE",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pushups/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS",
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "WRIST",
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "flexao-inclinada",
+    "name": "Flexão inclinada",
+    "description": "Versão mais fácil da flexão, com as mãos apoiadas em um banco ou superfície alta.",
+    "instructions": [
+      "Apoie as mãos em um banco, mesa firme ou parede.",
+      "Afaste os pés até o corpo ficar reto e inclinado.",
+      "Desça o peito até a borda do apoio e empurre de volta."
+    ],
+    "tips": [
+      "Quanto mais alto o apoio, mais fácil o exercício."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=COpDKiH4byU",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Push-Up/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "WRIST"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "supino-maquina",
+    "name": "Supino na máquina",
+    "description": "Supino guiado, mais seguro para aprender o movimento.",
+    "instructions": [
+      "Ajuste o banco para as alças ficarem na altura do meio do peito.",
+      "Segure as alças e empurre até estender os braços.",
+      "Volte devagar sem deixar a carga encostar."
+    ],
+    "tips": [
+      "Mantenha as costas apoiadas e os ombros para trás."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=bKSvckCwvh4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Bench_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "mergulho-paralelas",
+    "name": "Mergulho nas paralelas",
+    "description": "Exercício avançado com peso do corpo para peito e tríceps.",
+    "instructions": [
+      "Segure as barras paralelas com os braços estendidos.",
+      "Incline o tronco levemente à frente e desça dobrando os cotovelos.",
+      "Desça até os ombros ficarem na altura dos cotovelos e suba."
+    ],
+    "tips": [
+      "Não desça além do confortável para os ombros."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=LJz40nTE_sI",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dips_-_Chest_Version/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PUSH",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "ADVANCED",
+    "contraindications": [
+      "SHOULDER",
+      "ELBOW"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "puxada-frente",
+    "name": "Puxada frontal",
+    "description": "Principal exercício de máquina para as costas (dorsais).",
+    "instructions": [
+      "Sente com as coxas presas no apoio e segure a barra com pegada aberta.",
+      "Puxe a barra até a parte alta do peito, levando os cotovelos para baixo.",
+      "Volte controlando até estender os braços."
+    ],
+    "tips": [
+      "Não balance o tronco para puxar.",
+      "Pense em levar os cotovelos para o bolso."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=BOW9my4J_ek",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "CABLE",
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "puxada-triangulo",
+    "name": "Puxada com triângulo",
+    "description": "Puxada com pegada fechada, enfatizando a parte central das costas.",
+    "instructions": [
+      "Encaixe o triângulo na polia alta e sente com as coxas presas.",
+      "Puxe até o triângulo chegar perto do peito, cotovelos junto ao corpo.",
+      "Volte devagar até estender os braços."
+    ],
+    "tips": [
+      "Mantenha o peito aberto e o tronco levemente inclinado para trás."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=uAnrJBnxrZ0",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Close-Grip_Front_Lat_Pulldown/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "CABLE",
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "barra-fixa",
+    "name": "Barra fixa",
+    "description": "Exercício completo de costas com o peso do corpo.",
+    "instructions": [
+      "Segure a barra com as palmas para frente, um pouco mais aberto que os ombros.",
+      "Puxe o corpo até o queixo passar da barra.",
+      "Desça controlando até estender os braços."
+    ],
+    "tips": [
+      "Se ainda não consegue, use um elástico de assistência ou faça a puxada frontal."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=UqH_boZWFEU",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pullups/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS",
+      "CORE"
+    ],
+    "equipment": [
+      "PULL_UP_BAR"
+    ],
+    "difficulty": "ADVANCED",
+    "contraindications": [
+      "SHOULDER",
+      "ELBOW"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "remada-curvada-barra",
+    "name": "Remada curvada com barra",
+    "description": "Exercício de força para espessura das costas.",
+    "instructions": [
+      "Segure a barra, dobre levemente os joelhos e incline o tronco à frente com a coluna reta.",
+      "Puxe a barra até o umbigo levando os cotovelos para trás.",
+      "Desça controlando até estender os braços."
+    ],
+    "tips": [
+      "Nunca arredonde a lombar.",
+      "Mantenha o abdômen firme."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=JcaEfoMFlW8",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Barbell_Row/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS",
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "remada-unilateral-halter",
+    "name": "Remada unilateral com halter (serrote)",
+    "description": "Remada com um braço de cada vez, com apoio que protege a lombar.",
+    "instructions": [
+      "Apoie um joelho e uma mão no banco, coluna reta.",
+      "Com a outra mão, puxe o halter até a lateral do quadril.",
+      "Desça devagar até estender o braço. Troque de lado."
+    ],
+    "tips": [
+      "Puxe com as costas, não só com o braço."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=EUisRaNkCd4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Dumbbell_Row/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "remada-baixa",
+    "name": "Remada baixa na polia",
+    "description": "Remada sentada com cabo, ótima para postura e costas.",
+    "instructions": [
+      "Sente com os pés apoiados e os joelhos levemente dobrados, segurando o triângulo.",
+      "Com o tronco reto, puxe o triângulo até o abdômen juntando as escápulas.",
+      "Volte devagar estendendo os braços."
+    ],
+    "tips": [
+      "Não jogue o tronco para trás para puxar."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=0fHNK3d7mHk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "CABLE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "remada-maquina",
+    "name": "Remada na máquina",
+    "description": "Remada guiada com apoio no peito, segura para iniciantes.",
+    "instructions": [
+      "Ajuste o banco e apoie o peito na almofada.",
+      "Segure as alças e puxe levando os cotovelos para trás.",
+      "Volte devagar até estender os braços."
+    ],
+    "tips": [
+      "Junte as escápulas no fim do movimento."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=QyvIEdEHzHc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leverage_Iso_Row/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "pulldown-bracos-estendidos",
+    "name": "Pulldown com braços estendidos",
+    "description": "Isola os dorsais sem usar os bíceps.",
+    "instructions": [
+      "De frente para a polia alta, segure a barra com os braços estendidos.",
+      "Incline levemente o tronco e leve a barra até as coxas, mantendo os braços retos.",
+      "Volte devagar até a altura dos olhos."
+    ],
+    "tips": [
+      "Cotovelos levemente dobrados e fixos durante todo o movimento."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=rVR6Z7ovGO4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Straight-Arm_Pulldown/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "CORE"
+    ],
+    "equipment": [
+      "CABLE"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "remada-invertida",
+    "name": "Remada invertida",
+    "description": "Remada com o peso do corpo, usando uma barra baixa ou mesa firme.",
+    "instructions": [
+      "Deite embaixo de uma barra na altura da cintura e segure-a.",
+      "Com o corpo reto, puxe o peito até a barra.",
+      "Desça controlando até estender os braços."
+    ],
+    "tips": [
+      "Quanto mais em pé o corpo, mais fácil."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=UYSAjUGcZLg",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Inverted_Row/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "BICEPS",
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "PULL_UP_BAR"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "face-pull",
+    "name": "Face pull",
+    "description": "Fortalece a parte de trás dos ombros e melhora a postura.",
+    "instructions": [
+      "Prenda a corda na polia na altura do rosto.",
+      "Puxe a corda em direção ao rosto, abrindo as mãos e levando os cotovelos para trás e para cima.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Excelente para quem passa muito tempo sentado."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=TQehNnJT_hE",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Face_Pull/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "equipment": [
+      "CABLE",
+      "RESISTANCE_BAND"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "levantamento-terra",
+    "name": "Levantamento terra",
+    "description": "Exercício de força total para a cadeia posterior.",
+    "instructions": [
+      "Fique com os pés na largura do quadril e a barra sobre o meio dos pés.",
+      "Dobre quadril e joelhos, segure a barra e deixe a coluna reta e o peito aberto.",
+      "Empurre o chão e estenda quadril e joelhos juntos até ficar em pé.",
+      "Desça a barra junto às pernas, levando o quadril para trás."
+    ],
+    "tips": [
+      "A barra deve ficar sempre próxima do corpo.",
+      "Aprenda primeiro com carga leve e orientação."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=QiqUXcz2iyA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "BACK",
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "ADVANCED",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "desenvolvimento-halteres",
+    "name": "Desenvolvimento com halteres",
+    "description": "Principal exercício para ombros com halteres.",
+    "instructions": [
+      "Sente com as costas apoiadas e os halteres na altura das orelhas.",
+      "Empurre os halteres para cima até estender os braços.",
+      "Desça controlando até a altura das orelhas."
+    ],
+    "tips": [
+      "Não arqueie a lombar ao empurrar."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=L-iQfHVeuVg",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shoulder_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PUSH",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "TRICEPS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "desenvolvimento-barra",
+    "name": "Desenvolvimento militar com barra",
+    "description": "Desenvolvimento em pé com barra, trabalha ombros e estabilidade.",
+    "instructions": [
+      "Em pé, segure a barra na altura da clavícula, pegada na largura dos ombros.",
+      "Empurre a barra acima da cabeça até estender os braços.",
+      "Desça controlando até a clavícula."
+    ],
+    "tips": [
+      "Contraia glúteos e abdômen para proteger a lombar."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=o2LfBH1I8r8",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Military_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PUSH",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "TRICEPS",
+      "CORE"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "SHOULDER",
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "desenvolvimento-maquina",
+    "name": "Desenvolvimento na máquina",
+    "description": "Desenvolvimento guiado, seguro para iniciantes.",
+    "instructions": [
+      "Ajuste o banco para as alças ficarem na altura dos ombros.",
+      "Empurre para cima até estender os braços.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Mantenha as costas apoiadas no banco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Xd5bgkvYdfk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Machine_Shoulder_Military_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "VERTICAL_PUSH",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "TRICEPS"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "elevacao-lateral",
+    "name": "Elevação lateral",
+    "description": "Isolador para a parte lateral dos ombros.",
+    "instructions": [
+      "Em pé, segure um halter em cada mão ao lado do corpo.",
+      "Eleve os braços para os lados até a altura dos ombros, cotovelos levemente dobrados.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Use carga leve e não balance o corpo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=W5hRdgwEoEA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "elevacao-frontal",
+    "name": "Elevação frontal",
+    "description": "Isolador para a parte da frente dos ombros.",
+    "instructions": [
+      "Em pé, segure os halteres à frente das coxas.",
+      "Eleve um ou os dois braços à frente até a altura dos ombros.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Não use impulso do tronco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=jhxLYSm_P-k",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Front_Dumbbell_Raise/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "crucifixo-inverso",
+    "name": "Crucifixo inverso",
+    "description": "Fortalece a parte de trás dos ombros e a região entre as escápulas.",
+    "instructions": [
+      "Incline o tronco à frente com a coluna reta, halteres pendurados abaixo do peito.",
+      "Abra os braços para os lados até a altura dos ombros.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Ótimo para corrigir ombros projetados para frente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=NdvAiM9qGu0",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Flyes/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "encolhimento",
+    "name": "Encolhimento com halteres",
+    "description": "Trabalha o trapézio superior.",
+    "instructions": [
+      "Em pé, segure os halteres ao lado do corpo.",
+      "Eleve os ombros em direção às orelhas.",
+      "Segure um segundo e desça devagar."
+    ],
+    "tips": [
+      "Não gire os ombros, apenas suba e desça."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=YeILDnoeYEk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Shrug/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "NECK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "rosca-direta",
+    "name": "Rosca direta com barra",
+    "description": "Exercício base para os bíceps.",
+    "instructions": [
+      "Em pé, segure a barra com as palmas para frente na largura dos ombros.",
+      "Dobre os cotovelos e suba a barra até a altura do peito.",
+      "Desça devagar até estender os braços."
+    ],
+    "tips": [
+      "Cotovelos fixos ao lado do corpo, sem balançar o tronco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=yopIHJ-jr3w",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_FLEXION",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "ELBOW"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "rosca-alternada",
+    "name": "Rosca alternada com halteres",
+    "description": "Rosca com um braço de cada vez, girando o punho.",
+    "instructions": [
+      "Em pé, segure os halteres ao lado do corpo com as palmas viradas para dentro.",
+      "Suba um halter girando a palma para cima.",
+      "Desça devagar e repita com o outro braço."
+    ],
+    "tips": [
+      "Não deixe o cotovelo ir para frente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=AuBN9_8Iihc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Alternate_Bicep_Curl/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_FLEXION",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "rosca-martelo",
+    "name": "Rosca martelo",
+    "description": "Rosca com pegada neutra que trabalha bíceps e antebraço.",
+    "instructions": [
+      "Em pé, segure os halteres com as palmas viradas para o corpo.",
+      "Dobre os cotovelos subindo os halteres sem girar o punho.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Mantenha os cotovelos colados ao corpo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=0qkQy8V2FC0",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hammer_Curls/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_FLEXION",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "rosca-scott",
+    "name": "Rosca Scott",
+    "description": "Rosca com o braço apoiado, que isola bem os bíceps.",
+    "instructions": [
+      "Sente no banco Scott com a parte de trás dos braços apoiada.",
+      "Suba a barra dobrando os cotovelos.",
+      "Desça devagar sem estender totalmente o cotovelo de forma brusca."
+    ],
+    "tips": [
+      "Controle a descida para proteger o cotovelo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Kh4G5N48EO8",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Preacher_Curl/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_FLEXION",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BARBELL",
+      "MACHINE"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "ELBOW"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "rosca-polia",
+    "name": "Rosca na polia",
+    "description": "Rosca com tensão constante do cabo.",
+    "instructions": [
+      "De frente para a polia baixa, segure a barra com as palmas para cima.",
+      "Dobre os cotovelos subindo a barra até o peito.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Fique em pé reto, sem jogar o corpo para trás."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=zqklqTcOsbo",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Biceps_Cable_Curl/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_FLEXION",
+    "primaryMuscle": "BICEPS",
+    "secondaryMuscles": [
+      "FOREARMS"
+    ],
+    "equipment": [
+      "CABLE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "triceps-pulley",
+    "name": "Tríceps pulley",
+    "description": "Principal isolador de tríceps na polia.",
+    "instructions": [
+      "De frente para a polia alta, segure a barra com os cotovelos junto ao corpo.",
+      "Empurre a barra para baixo até estender os braços.",
+      "Volte devagar até os antebraços ficarem paralelos ao chão."
+    ],
+    "tips": [
+      "Somente os antebraços se movem."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=LlJV9owrwX4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_EXTENSION",
+    "primaryMuscle": "TRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "CABLE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "triceps-corda",
+    "name": "Tríceps na corda",
+    "description": "Variação do pulley com corda, abrindo as mãos no final.",
+    "instructions": [
+      "Segure a corda na polia alta, cotovelos junto ao corpo.",
+      "Empurre para baixo e abra as mãos no final do movimento.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Contraia o tríceps por um segundo embaixo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=7le1JRUUagM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown_-_Rope_Attachment/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_EXTENSION",
+    "primaryMuscle": "TRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "CABLE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "triceps-frances",
+    "name": "Tríceps francês com halter",
+    "description": "Trabalha o tríceps com o braço acima da cabeça.",
+    "instructions": [
+      "Segure um halter com as duas mãos acima da cabeça.",
+      "Dobre os cotovelos descendo o halter atrás da cabeça.",
+      "Estenda os braços de volta."
+    ],
+    "tips": [
+      "Mantenha os cotovelos apontados para frente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=hMY9E-qy20k",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Dumbbell_Triceps_Extension/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_EXTENSION",
+    "primaryMuscle": "TRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "SHOULDER",
+      "ELBOW"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "triceps-testa",
+    "name": "Tríceps testa",
+    "description": "Isolador de tríceps deitado com barra.",
+    "instructions": [
+      "Deite no banco com a barra acima do peito e os braços estendidos.",
+      "Dobre os cotovelos descendo a barra em direção à testa.",
+      "Estenda os braços de volta."
+    ],
+    "tips": [
+      "Use carga moderada e controle a descida."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=5yqU0BnErZc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/EZ-Bar_Skullcrusher/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_EXTENSION",
+    "primaryMuscle": "TRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BARBELL",
+      "BENCH"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "ELBOW"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "mergulho-banco",
+    "name": "Mergulho no banco",
+    "description": "Tríceps com o peso do corpo usando um banco ou cadeira.",
+    "instructions": [
+      "Apoie as mãos na borda do banco atrás do corpo, pernas à frente.",
+      "Desça o quadril dobrando os cotovelos até cerca de 90°.",
+      "Empurre de volta até estender os braços."
+    ],
+    "tips": [
+      "Mantenha o quadril perto do banco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=LdfpvZPnUSI",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bench_Dips/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_EXTENSION",
+    "primaryMuscle": "TRICEPS",
+    "secondaryMuscles": [
+      "CHEST",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER",
+      "WRIST"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "triceps-coice",
+    "name": "Tríceps coice",
+    "description": "Isolador de tríceps com halter, um braço de cada vez.",
+    "instructions": [
+      "Apoie uma mão e um joelho no banco, braço de trabalho com o cotovelo junto ao corpo.",
+      "Estenda o braço para trás.",
+      "Volte devagar até 90°."
+    ],
+    "tips": [
+      "O braço (acima do cotovelo) não se move."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=dnyUwaA7Pok",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Tricep_Dumbbell_Kickback/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ELBOW_EXTENSION",
+    "primaryMuscle": "TRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "agachamento-livre",
+    "name": "Agachamento livre com barra",
+    "description": "O exercício mais completo para pernas e glúteos.",
+    "instructions": [
+      "Apoie a barra na parte alta das costas e afaste os pés na largura dos ombros.",
+      "Desça levando o quadril para trás e para baixo, joelhos na direção dos pés.",
+      "Desça até as coxas ficarem paralelas ao chão ou o quanto for confortável.",
+      "Empurre o chão e suba."
+    ],
+    "tips": [
+      "Mantenha o peito aberto e a coluna neutra.",
+      "Os joelhos podem passar da ponta dos pés, desde que os calcanhares fiquem no chão."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=rM6SDUdl9fs",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Squat/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS",
+      "CORE"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "KNEE",
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "agachamento-goblet",
+    "name": "Agachamento goblet",
+    "description": "Agachamento segurando um peso no peito, ótimo para aprender o movimento.",
+    "instructions": [
+      "Segure um halter ou kettlebell junto ao peito.",
+      "Desça como se fosse sentar entre os calcanhares, cotovelos entre os joelhos.",
+      "Suba empurrando o chão."
+    ],
+    "tips": [
+      "O peso à frente ajuda a manter o tronco reto."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=DF9sXArkDUw",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Goblet_Squat/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CORE"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "KETTLEBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "agachamento-livre-peso-corporal",
+    "name": "Agachamento com peso do corpo",
+    "description": "Base de todos os agachamentos, pode ser feito em qualquer lugar.",
+    "instructions": [
+      "Fique com os pés na largura dos ombros e os braços à frente.",
+      "Desça levando o quadril para trás e para baixo.",
+      "Suba empurrando o chão com o pé inteiro."
+    ],
+    "tips": [
+      "Se tiver dificuldade, agache até uma cadeira."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ajzahtQpPAg",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Squat/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "leg-press",
+    "name": "Leg press 45°",
+    "description": "Exercício de pernas guiado, permite carga alta com segurança.",
+    "instructions": [
+      "Sente com as costas apoiadas e os pés na plataforma na largura do quadril.",
+      "Destrave e desça a plataforma dobrando os joelhos até cerca de 90°.",
+      "Empurre até quase estender os joelhos."
+    ],
+    "tips": [
+      "Não deixe o quadril sair do banco na descida.",
+      "Não trave os joelhos no alto."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=waAxlYvtCcI",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "hack",
+    "name": "Agachamento hack",
+    "description": "Agachamento guiado com foco em quadríceps.",
+    "instructions": [
+      "Apoie as costas e os ombros na máquina, pés na plataforma.",
+      "Destrave e desça dobrando os joelhos.",
+      "Suba empurrando a plataforma."
+    ],
+    "tips": [
+      "Pés mais à frente aumentam o trabalho de glúteos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Whp712OHPl8",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hack_Squat/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "cadeira-extensora",
+    "name": "Cadeira extensora",
+    "description": "Isolador de quadríceps.",
+    "instructions": [
+      "Sente com as costas apoiadas e o rolo na frente dos tornozelos.",
+      "Estenda os joelhos até as pernas ficarem retas.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Segure um segundo no alto contraindo a coxa."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=pJZXbaF-MCM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Extensions/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "mesa-flexora",
+    "name": "Mesa flexora",
+    "description": "Isolador da parte de trás das coxas.",
+    "instructions": [
+      "Deite de bruços com o rolo atrás dos tornozelos.",
+      "Dobre os joelhos trazendo os calcanhares em direção ao glúteo.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Mantenha o quadril encostado no banco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=8Nat6GRiEoc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lying_Leg_Curls/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [
+      "CALVES"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "cadeira-flexora",
+    "name": "Cadeira flexora",
+    "description": "Isolador de posteriores de coxa na posição sentada.",
+    "instructions": [
+      "Sente com o rolo atrás dos tornozelos e a trava sobre as coxas.",
+      "Dobre os joelhos levando o rolo para baixo.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Não tire as costas do encosto."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=1wvGiK1C67E",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Leg_Curl/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "stiff-barra",
+    "name": "Stiff com barra",
+    "description": "Trabalha posteriores de coxa e glúteos com foco no alongamento.",
+    "instructions": [
+      "Em pé, segure a barra na frente das coxas, joelhos levemente dobrados.",
+      "Leve o quadril para trás descendo a barra rente às pernas, coluna reta.",
+      "Desça até sentir a parte de trás da coxa alongar e suba."
+    ],
+    "tips": [
+      "A coluna nunca arredonda."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=BHfY5-jGNDA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Barbell_Deadlift/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "BACK"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "stiff-halteres",
+    "name": "Stiff com halteres",
+    "description": "Versão com halteres do stiff, boa para treinar em casa.",
+    "instructions": [
+      "Segure os halteres à frente das coxas, joelhos levemente dobrados.",
+      "Leve o quadril para trás descendo os halteres junto às pernas.",
+      "Suba contraindo os glúteos."
+    ],
+    "tips": [
+      "Pense em empurrar o quadril para trás, não em abaixar o tronco."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=cETLf4xXYCQ",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Stiff-Legged_Dumbbell_Deadlift/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "terra-romeno",
+    "name": "Levantamento terra romeno",
+    "description": "Variação do terra com foco em posteriores e glúteos.",
+    "instructions": [
+      "Em pé, segure a barra com os braços estendidos.",
+      "Dobre levemente os joelhos e leve o quadril para trás, descendo a barra até abaixo dos joelhos.",
+      "Suba estendendo o quadril."
+    ],
+    "tips": [
+      "Barra sempre colada às pernas."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=jSomWOwLiGE",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Romanian_Deadlift/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "BACK"
+    ],
+    "equipment": [
+      "BARBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "afundo-halteres",
+    "name": "Afundo com halteres",
+    "description": "Trabalha cada perna separadamente, melhorando equilíbrio e força.",
+    "instructions": [
+      "Segure os halteres ao lado do corpo e dê um passo à frente.",
+      "Desça o joelho de trás em direção ao chão, os dois joelhos a cerca de 90°.",
+      "Empurre com a perna da frente e volte. Alterne as pernas."
+    ],
+    "tips": [
+      "Tronco reto e passo longo o suficiente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=6Zz_RG0EHFE",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Lunges/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "LUNGE",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "afundo-reverso",
+    "name": "Afundo reverso",
+    "description": "Afundo dando o passo para trás, mais gentil com os joelhos.",
+    "instructions": [
+      "Em pé, dê um passo para trás.",
+      "Desça o joelho de trás em direção ao chão.",
+      "Empurre com a perna da frente para voltar. Alterne."
+    ],
+    "tips": [
+      "Pode ser feito sem peso no começo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=mUvbDSFffE4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Rear_Lunge/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "LUNGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "QUADRICEPS",
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "agachamento-bulgaro",
+    "name": "Agachamento búlgaro",
+    "description": "Agachamento unilateral com o pé de trás elevado.",
+    "instructions": [
+      "Apoie o peito do pé de trás em um banco e afaste a perna da frente.",
+      "Desça o joelho de trás em direção ao chão.",
+      "Suba empurrando com a perna da frente."
+    ],
+    "tips": [
+      "Tronco levemente inclinado aumenta o trabalho de glúteo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=a3-bQbTdA_0",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Split_Squat_with_Dumbbells/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "LUNGE",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "passada",
+    "name": "Passada (avanço caminhando)",
+    "description": "Avanço alternando as pernas enquanto caminha.",
+    "instructions": [
+      "Dê um passo longo à frente e desça o joelho de trás.",
+      "Suba trazendo a perna de trás direto para o próximo passo.",
+      "Continue alternando."
+    ],
+    "tips": [
+      "Mantenha o tronco reto e o olhar à frente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=s1O6AwdnAqo",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bodyweight_Walking_Lunge/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "LUNGE",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "subida-no-banco",
+    "name": "Subida no banco (step-up)",
+    "description": "Subir em um banco ou degrau, um passo de cada vez.",
+    "instructions": [
+      "Fique de frente para um banco ou degrau firme.",
+      "Apoie um pé inteiro no banco e suba empurrando com essa perna.",
+      "Desça controlando e alterne."
+    ],
+    "tips": [
+      "Use um degrau baixo no começo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=BGtG8a-wAsc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Step_Ups/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "LUNGE",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "BENCH",
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "elevacao-pelvica",
+    "name": "Elevação pélvica",
+    "description": "O melhor exercício para força e volume de glúteos.",
+    "instructions": [
+      "Apoie a parte alta das costas no banco e a barra sobre o quadril.",
+      "Com os pés no chão, suba o quadril até alinhar com o tronco.",
+      "Contraia os glúteos no alto e desça devagar."
+    ],
+    "tips": [
+      "Use uma almofada na barra.",
+      "Queixo levemente para baixo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ptK0azwOXwM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Hip_Thrust/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "BARBELL",
+      "BENCH"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "ponte-gluteo",
+    "name": "Ponte de glúteo",
+    "description": "Fortalece glúteos e protege a lombar. Ótimo para iniciantes e reabilitação.",
+    "instructions": [
+      "Deite de barriga para cima com os joelhos dobrados e os pés no chão.",
+      "Suba o quadril até formar uma linha reta dos ombros aos joelhos.",
+      "Segure um segundo e desça devagar."
+    ],
+    "tips": [
+      "Empurre o chão com os calcanhares."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=6jS6aH-78w4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Butt_Lift_Bridge/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "ponte-unilateral",
+    "name": "Ponte de glúteo unilateral",
+    "description": "Versão de uma perna só da ponte, mais desafiadora.",
+    "instructions": [
+      "Deite com um joelho dobrado e a outra perna estendida no ar.",
+      "Suba o quadril empurrando com o pé apoiado.",
+      "Desça devagar e troque de lado."
+    ],
+    "tips": [
+      "Não deixe o quadril inclinar para um lado."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=HmxvYqmPXfk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Single_Leg_Glute_Bridge/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "cadeira-abdutora",
+    "name": "Cadeira abdutora",
+    "description": "Trabalha a lateral do quadril (glúteo médio).",
+    "instructions": [
+      "Sente na máquina com as almofadas do lado de fora dos joelhos.",
+      "Abra as pernas contra a resistência.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Incline levemente o tronco à frente para mais glúteo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=50qHGus1TZk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Thigh_Abductor/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "cadeira-adutora",
+    "name": "Cadeira adutora",
+    "description": "Trabalha a parte interna das coxas.",
+    "instructions": [
+      "Sente com as almofadas do lado de dentro dos joelhos.",
+      "Feche as pernas contra a resistência.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Não deixe a carga bater na volta."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=goQVyEGMYMM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Thigh_Adductor/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "ADDUCTORS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "coice-gluteo",
+    "name": "Coice de glúteo",
+    "description": "Isola o glúteo, pode ser feito no chão ou na polia.",
+    "instructions": [
+      "Fique de quatro apoios, mãos abaixo dos ombros.",
+      "Leve uma perna para trás e para cima, com o joelho dobrado ou estendido.",
+      "Volte devagar e troque de lado."
+    ],
+    "tips": [
+      "Não arqueie a lombar para subir mais a perna."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=abUpYx2Y6nA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Glute_Kickback/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "CABLE",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "abducao-quadril-deitado",
+    "name": "Abdução de quadril deitado",
+    "description": "Fortalece o glúteo médio, importante para joelho e quadril.",
+    "instructions": [
+      "Deite de lado com as pernas estendidas.",
+      "Eleve a perna de cima sem girar o quadril.",
+      "Desça devagar e troque de lado."
+    ],
+    "tips": [
+      "Movimento curto e controlado é suficiente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=yyp20AYS9tM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Leg_Raises/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "ostra-elastico",
+    "name": "Ostra (clamshell) com elástico",
+    "description": "Exercício clássico de fisioterapia para glúteo médio e estabilidade do joelho.",
+    "instructions": [
+      "Deite de lado com os joelhos dobrados e os pés juntos, elástico acima dos joelhos.",
+      "Mantendo os pés juntos, abra o joelho de cima.",
+      "Feche devagar e troque de lado."
+    ],
+    "tips": [
+      "Não deixe o quadril rolar para trás."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=hfloPneK6AA",
+    "imageUrl": null,
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "RESISTANCE_BAND",
+      "MAT",
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "panturrilha-em-pe",
+    "name": "Panturrilha em pé",
+    "description": "Fortalece as panturrilhas.",
+    "instructions": [
+      "Fique com a ponta dos pés em um degrau e os calcanhares para fora.",
+      "Suba na ponta dos pés o máximo possível.",
+      "Desça devagar até alongar a panturrilha."
+    ],
+    "tips": [
+      "Pausa de um segundo no alto."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=cklp_Xh5V8M",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Calf_Raises/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "MACHINE",
+      "BODYWEIGHT",
+      "DUMBBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "panturrilha-sentado",
+    "name": "Panturrilha sentado",
+    "description": "Trabalha a parte profunda da panturrilha (sóleo).",
+    "instructions": [
+      "Sente com a almofada sobre as coxas e a ponta dos pés na plataforma.",
+      "Suba os calcanhares o máximo possível.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Amplitude completa vale mais que carga."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=qP9GavDpYmw",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Calf_Raise/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "kettlebell-swing",
+    "name": "Kettlebell swing",
+    "description": "Movimento explosivo de quadril que trabalha força e condicionamento.",
+    "instructions": [
+      "Fique com os pés um pouco mais afastados que os ombros, kettlebell à frente.",
+      "Leve o kettlebell entre as pernas jogando o quadril para trás.",
+      "Estenda o quadril com força, projetando o kettlebell até a altura do peito."
+    ],
+    "tips": [
+      "A força vem do quadril, não dos braços."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=MB87gQFA_y0",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/One-Arm_Kettlebell_Swings/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "HAMSTRINGS",
+      "CORE",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "KETTLEBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "agachamento-sumo",
+    "name": "Agachamento sumô",
+    "description": "Agachamento com pernas afastadas que trabalha glúteos e parte interna das coxas.",
+    "instructions": [
+      "Afaste bem os pés com as pontas viradas para fora, peso segurado entre as pernas.",
+      "Desça mantendo o tronco reto e os joelhos na direção dos pés.",
+      "Suba contraindo os glúteos."
+    ],
+    "tips": [
+      "Joelhos sempre apontando para os pés."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=WB_4TySrqNA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plie_Dumbbell_Squat/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "ADDUCTORS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "KETTLEBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "isometria-parede",
+    "name": "Agachamento isométrico na parede",
+    "description": "Fortalece as coxas sem impacto. Muito usado na reabilitação de joelho.",
+    "instructions": [
+      "Encoste as costas na parede e afaste os pés cerca de dois palmos.",
+      "Deslize para baixo até os joelhos ficarem num ângulo confortável (60° a 90°).",
+      "Segure a posição pelo tempo indicado."
+    ],
+    "tips": [
+      "Comece com pouca flexão de joelho e aumente aos poucos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=A7WRWEb5fvU",
+    "imageUrl": null,
+    "category": "STRENGTH",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "extensao-terminal-joelho",
+    "name": "Extensão terminal de joelho com elástico",
+    "description": "Exercício de fisioterapia para ativar o quadríceps e estabilizar o joelho.",
+    "instructions": [
+      "Prenda um elástico em um ponto fixo e passe-o atrás do joelho.",
+      "Com o joelho levemente dobrado, estenda-o totalmente contra o elástico.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Contraia bem a coxa no fim de cada repetição."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=pMOMsPuTgr8",
+    "imageUrl": null,
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "RESISTANCE_BAND"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "rotacao-externa-ombro",
+    "name": "Rotação externa de ombro com elástico",
+    "description": "Fortalece o manguito rotador e protege o ombro.",
+    "instructions": [
+      "Prenda o elástico na altura do cotovelo e fique de lado para ele.",
+      "Com o cotovelo colado ao corpo e dobrado a 90°, gire o antebraço para fora.",
+      "Volte devagar e troque de lado."
+    ],
+    "tips": [
+      "Uma toalha entre o cotovelo e o corpo ajuda a manter a posição."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ORbx5wJFdYU",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/External_Rotation_with_Band/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "RESISTANCE_BAND"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "rotacao-interna-ombro",
+    "name": "Rotação interna de ombro com elástico",
+    "description": "Complementa a rotação externa no fortalecimento do ombro.",
+    "instructions": [
+      "Prenda o elástico na altura do cotovelo e fique de lado para ele.",
+      "Com o cotovelo colado ao corpo, gire o antebraço para dentro em direção à barriga.",
+      "Volte devagar e troque de lado."
+    ],
+    "tips": [
+      "Movimento lento e sem dor."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=2N6XWsV4pIU",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Internal_Rotation_with_Band/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "RESISTANCE_BAND"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "abertura-elastico",
+    "name": "Abertura com elástico (band pull apart)",
+    "description": "Fortalece a parte de trás dos ombros e melhora a postura.",
+    "instructions": [
+      "Segure o elástico à frente do peito com os braços estendidos.",
+      "Abra os braços esticando o elástico até ele encostar no peito.",
+      "Volte devagar."
+    ],
+    "tips": [
+      "Junte as escápulas no fim do movimento."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=pASXdGKh-nc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Band_Pull_Apart/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "equipment": [
+      "RESISTANCE_BAND"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "hiperextensao-lombar",
+    "name": "Hiperextensão lombar",
+    "description": "Fortalece lombar, glúteos e posteriores.",
+    "instructions": [
+      "Posicione o quadril no apoio do banco romano, pés presos.",
+      "Desça o tronco com a coluna reta.",
+      "Suba até alinhar o tronco com as pernas, sem passar disso."
+    ],
+    "tips": [
+      "Não hiperestenda a coluna no alto."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=z0rx9swRDR0",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hyperextensions_Back_Extensions/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "HINGE",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "GLUTES",
+      "HAMSTRINGS"
+    ],
+    "equipment": [
+      "MACHINE",
+      "BENCH"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "superman",
+    "name": "Superman",
+    "description": "Fortalece a musculatura das costas sem equipamento.",
+    "instructions": [
+      "Deite de bruços com os braços estendidos à frente.",
+      "Eleve braços, peito e pernas do chão ao mesmo tempo.",
+      "Segure um ou dois segundos e desça."
+    ],
+    "tips": [
+      "Olhe para o chão para não forçar o pescoço."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=17ElZ1pYuJE",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Superman/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "isometria-pescoco",
+    "name": "Isometria de pescoço",
+    "description": "Fortalece o pescoço com a própria mão como resistência.",
+    "instructions": [
+      "Sentado com a coluna reta, apoie a mão na testa.",
+      "Empurre a cabeça contra a mão sem deixar a cabeça se mover.",
+      "Segure alguns segundos e repita com a mão atrás da cabeça."
+    ],
+    "tips": [
+      "Use força leve. Não deve doer."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=4rK-m6GvNCk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Isometric_Neck_Exercise_-_Front_And_Back/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "ISOLATION",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "caminhada-do-fazendeiro",
+    "name": "Caminhada do fazendeiro",
+    "description": "Carregar peso caminhando: trabalha pegada, core e postura.",
+    "instructions": [
+      "Segure um peso pesado em cada mão ao lado do corpo.",
+      "Caminhe com passos curtos, tronco reto e ombros para trás.",
+      "Caminhe pelo tempo ou distância indicada."
+    ],
+    "tips": [
+      "Não deixe os ombros caírem para frente."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=NH7Xv-7NQNQ",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Farmers_Walk/0.jpg",
+    "category": "STRENGTH",
+    "movementPattern": "CARRY",
+    "primaryMuscle": "FOREARMS",
+    "secondaryMuscles": [
+      "CORE",
+      "BACK",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "DUMBBELL",
+      "KETTLEBELL"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "prancha",
+    "name": "Prancha",
+    "description": "Exercício base de estabilidade do abdômen e da coluna.",
+    "instructions": [
+      "Apoie os antebraços no chão com os cotovelos abaixo dos ombros.",
+      "Estenda as pernas e deixe o corpo reto da cabeça aos pés.",
+      "Segure a posição contraindo abdômen e glúteos."
+    ],
+    "tips": [
+      "Se ficar difícil, apoie os joelhos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=qNRqGqESAWU",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "prancha-lateral",
+    "name": "Prancha lateral",
+    "description": "Fortalece a lateral do abdômen (oblíquos) e estabiliza o quadril.",
+    "instructions": [
+      "Deite de lado e apoie o antebraço com o cotovelo abaixo do ombro.",
+      "Eleve o quadril até o corpo formar uma linha reta.",
+      "Segure e troque de lado."
+    ],
+    "tips": [
+      "Versão mais fácil: joelhos dobrados e apoiados."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=zt7PjySXWCw",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Bridge/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "GLUTES",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "SHOULDER"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "abdominal-supra",
+    "name": "Abdominal supra (crunch)",
+    "description": "Abdominal clássico para a parte superior do abdômen.",
+    "instructions": [
+      "Deite de barriga para cima com os joelhos dobrados.",
+      "Com as mãos no peito ou ao lado da cabeça, tire as escápulas do chão.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Não puxe a cabeça com as mãos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=mfkfUkj24co",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Crunches/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "NECK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "abdominal-bicicleta",
+    "name": "Abdominal bicicleta",
+    "description": "Trabalha abdômen e oblíquos com movimento alternado.",
+    "instructions": [
+      "Deite com as mãos ao lado da cabeça e as pernas elevadas.",
+      "Leve um cotovelo em direção ao joelho oposto enquanto estica a outra perna.",
+      "Alterne os lados em ritmo controlado."
+    ],
+    "tips": [
+      "Mantenha a lombar encostada no chão."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=apmprS8H1MY",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Air_Bike/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "NECK",
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "elevacao-de-pernas",
+    "name": "Elevação de pernas deitado",
+    "description": "Trabalha a parte inferior do abdômen.",
+    "instructions": [
+      "Deite de barriga para cima com as mãos ao lado do corpo ou sob o quadril.",
+      "Eleve as pernas estendidas até formar 90° com o tronco.",
+      "Desça devagar sem encostar no chão."
+    ],
+    "tips": [
+      "Se a lombar sair do chão, dobre os joelhos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=FjC00A6g7ok",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Flat_Bench_Lying_Leg_Raise/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT",
+      "BENCH"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "abdominal-infra",
+    "name": "Abdominal infra (reverso)",
+    "description": "Abdominal para a parte de baixo do abdômen, com menos tensão no pescoço.",
+    "instructions": [
+      "Deite com os joelhos dobrados e as pernas elevadas.",
+      "Traga os joelhos em direção ao peito tirando o quadril do chão.",
+      "Desça devagar."
+    ],
+    "tips": [
+      "Movimento curto e controlado, sem embalo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ixJcUH8AlL8",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Reverse_Crunch/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead bug",
+    "description": "Estabiliza o core protegendo a lombar. Muito usado em reabilitação.",
+    "instructions": [
+      "Deite com os braços estendidos para o teto e os joelhos a 90° no ar.",
+      "Estenda um braço para trás e a perna oposta à frente, sem deixar a lombar sair do chão.",
+      "Volte e alterne os lados."
+    ],
+    "tips": [
+      "Respire devagar e mantenha a lombar colada no chão."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=0loS0bRNqfs",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dead_Bug/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "perdigueiro",
+    "name": "Perdigueiro (bird dog)",
+    "description": "Estabilidade de coluna e quadril em quatro apoios. Ótimo para dor lombar.",
+    "instructions": [
+      "Fique em quatro apoios com as mãos abaixo dos ombros e os joelhos abaixo do quadril.",
+      "Estenda um braço à frente e a perna oposta para trás, mantendo o tronco parado.",
+      "Volte e alterne os lados."
+    ],
+    "tips": [
+      "Imagine um copo de água nas costas que não pode cair."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=d4KVMH5da7U",
+    "imageUrl": null,
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "GLUTES",
+      "BACK"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "pallof-press",
+    "name": "Pallof press",
+    "description": "Exercício anti-rotação que fortalece o core e protege a coluna.",
+    "instructions": [
+      "Fique de lado para a polia ou elástico, segurando a alça junto ao peito.",
+      "Empurre as mãos para frente até estender os braços, sem deixar o tronco girar.",
+      "Volte devagar e troque de lado."
+    ],
+    "tips": [
+      "Quanto mais longe do ponto de apoio, mais difícil."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Wez6pSiwfJg",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Pallof_Press/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "CABLE",
+      "RESISTANCE_BAND"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "escalador",
+    "name": "Escalador (mountain climber)",
+    "description": "Cardio e abdômen ao mesmo tempo.",
+    "instructions": [
+      "Fique em posição de prancha com os braços estendidos.",
+      "Traga um joelho em direção ao peito e volte.",
+      "Alterne as pernas rapidamente, mantendo o quadril baixo."
+    ],
+    "tips": [
+      "Ritmo mais lento para iniciantes."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Eni-G2H-WUA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Mountain_Climbers/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "SHOULDERS",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "WRIST"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "russian-twist",
+    "name": "Rotação russa (russian twist)",
+    "description": "Trabalha os oblíquos com rotação de tronco.",
+    "instructions": [
+      "Sente com os joelhos dobrados e incline o tronco para trás com a coluna reta.",
+      "Gire o tronco levando as mãos de um lado ao outro do quadril.",
+      "Continue alternando."
+    ],
+    "tips": [
+      "Gire o tronco, não só os braços."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Nl-txzo-7WQ",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Russian_Twist/0.jpg",
+    "category": "CORE",
+    "movementPattern": "CORE",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT",
+      "DUMBBELL"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "polichinelo",
+    "name": "Polichinelo",
+    "description": "Cardio simples para aquecer e acelerar o coração.",
+    "instructions": [
+      "Em pé, pés juntos e braços ao lado do corpo.",
+      "Salte abrindo as pernas e levando os braços acima da cabeça.",
+      "Salte de volta à posição inicial e repita."
+    ],
+    "tips": [
+      "Versão sem impacto: abra uma perna de cada vez."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=YJbkVbNNops",
+    "imageUrl": null,
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "CALVES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "burpee",
+    "name": "Burpee",
+    "description": "Exercício de corpo inteiro de alta intensidade.",
+    "instructions": [
+      "Agache e apoie as mãos no chão.",
+      "Jogue as pernas para trás ficando em prancha.",
+      "Traga as pernas de volta, levante e salte com os braços para cima."
+    ],
+    "tips": [
+      "Versão mais leve: sem salto e sem jogar as pernas, apenas dando passos para trás."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=ApxlA_sn2yc",
+    "imageUrl": null,
+    "category": "PLYOMETRIC",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "CHEST",
+      "QUADRICEPS",
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "KNEE",
+      "WRIST",
+      "LOWER_BACK"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "pular-corda",
+    "name": "Pular corda",
+    "description": "Cardio eficiente que melhora coordenação e condicionamento.",
+    "instructions": [
+      "Segure as pontas da corda com os cotovelos perto do corpo.",
+      "Gire a corda com os punhos e salte baixo na ponta dos pés.",
+      "Mantenha um ritmo constante."
+    ],
+    "tips": [
+      "Saltos baixos, só o suficiente para a corda passar."
+    ],
+    "videoUrl": "https://www.youtube.com/shorts/mWzHQ56xwnQ",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rope_Jumping/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [
+      "FULL_BODY"
+    ],
+    "equipment": [
+      "JUMP_ROPE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "corrida-esteira",
+    "name": "Corrida na esteira",
+    "description": "Cardio clássico para condicionamento e gasto calórico.",
+    "instructions": [
+      "Comece caminhando para aquecer.",
+      "Aumente a velocidade até um trote confortável.",
+      "Mantenha a postura reta e a passada natural."
+    ],
+    "tips": [
+      "Você deve conseguir falar frases curtas durante a corrida moderada."
+    ],
+    "videoUrl": "https://www.youtube.com/shorts/oLTf4l8lE-k",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Jogging_Treadmill/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "QUADRICEPS",
+      "CALVES"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "caminhada-inclinada",
+    "name": "Caminhada inclinada na esteira",
+    "description": "Cardio de baixo impacto com bom gasto calórico.",
+    "instructions": [
+      "Ajuste a inclinação entre 5% e 12%.",
+      "Caminhe em ritmo acelerado sem se segurar no corrimão.",
+      "Mantenha o ritmo pelo tempo indicado."
+    ],
+    "tips": [
+      "Ótima opção para quem tem dor no joelho ao correr."
+    ],
+    "videoUrl": "https://www.youtube.com/shorts/zoAB8B95i9Y",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Walking_Treadmill/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CALVES"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "caminhada",
+    "name": "Caminhada ao ar livre",
+    "description": "Cardio de baixo impacto que pode ser feito em qualquer lugar.",
+    "instructions": [
+      "Use um tênis confortável.",
+      "Caminhe em ritmo acelerado, balançando os braços.",
+      "Mantenha o ritmo pelo tempo indicado."
+    ],
+    "tips": [
+      "Ritmo ideal: você fala, mas não consegue cantar."
+    ],
+    "videoUrl": "https://www.youtube.com/shorts/qk9RpothjHs",
+    "imageUrl": null,
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "CALVES",
+      "GLUTES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "bicicleta-ergometrica",
+    "name": "Bicicleta ergométrica",
+    "description": "Cardio sem impacto, bom para joelhos sensíveis.",
+    "instructions": [
+      "Ajuste o banco para o joelho ficar quase estendido com o pedal embaixo.",
+      "Pedale em ritmo constante.",
+      "Aumente a carga ou a velocidade conforme indicado."
+    ],
+    "tips": [
+      "Banco baixo demais força o joelho."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=JF7P6b94bDs",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bicycling_Stationary/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CALVES"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "eliptico",
+    "name": "Elíptico (transport)",
+    "description": "Cardio de corpo inteiro com baixo impacto.",
+    "instructions": [
+      "Suba no aparelho e segure as alças móveis.",
+      "Movimente pernas e braços de forma coordenada.",
+      "Mantenha o ritmo pelo tempo indicado."
+    ],
+    "tips": [
+      "Mantenha o tronco reto, sem se apoiar demais."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=DqIK1dgtBHk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elliptical_Trainer/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "QUADRICEPS",
+      "GLUTES"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "remo-ergometro",
+    "name": "Remo ergômetro",
+    "description": "Cardio de corpo inteiro que também trabalha as costas.",
+    "instructions": [
+      "Sente com os pés presos e segure a alça com os braços estendidos.",
+      "Empurre com as pernas, depois incline levemente o tronco e puxe a alça até o abdômen.",
+      "Volte na ordem inversa: braços, tronco e pernas."
+    ],
+    "tips": [
+      "A força vem principalmente das pernas."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=acvBTy4sRKM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Rowing_Stationary/0.jpg",
+    "category": "CARDIO",
+    "movementPattern": "HORIZONTAL_PULL",
+    "primaryMuscle": "FULL_BODY",
+    "secondaryMuscles": [
+      "BACK",
+      "QUADRICEPS",
+      "CORE"
+    ],
+    "equipment": [
+      "MACHINE"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "agachamento-com-salto",
+    "name": "Agachamento com salto",
+    "description": "Exercício explosivo para potência de pernas.",
+    "instructions": [
+      "Faça um agachamento com os pés na largura dos ombros.",
+      "Suba explosivamente e salte o mais alto possível.",
+      "Aterrisse suave, já descendo para o próximo agachamento."
+    ],
+    "tips": [
+      "Aterrisse com os joelhos levemente dobrados, sem barulho."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=PHrKn4JaAG4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Freehand_Jump_Squat/0.jpg",
+    "category": "PLYOMETRIC",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CALVES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "salto-na-caixa",
+    "name": "Salto na caixa",
+    "description": "Treino de potência para esportes.",
+    "instructions": [
+      "Fique de frente para uma caixa firme.",
+      "Agache levemente e salte para cima da caixa, aterrissando com os dois pés.",
+      "Desça da caixa com um passo, sem saltar para trás."
+    ],
+    "tips": [
+      "Comece com uma caixa baixa."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=FC9803PT-o4",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Box_Jump_Multiple_Response/0.jpg",
+    "category": "PLYOMETRIC",
+    "movementPattern": "SQUAT",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "GLUTES",
+      "CALVES"
+    ],
+    "equipment": [
+      "BENCH"
+    ],
+    "difficulty": "ADVANCED",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "salto-lateral",
+    "name": "Salto lateral",
+    "description": "Potência lateral e estabilidade para esportes de mudança de direção.",
+    "instructions": [
+      "Em pé sobre uma perna, salte lateralmente para o outro lado.",
+      "Aterrisse na outra perna, estabilizando por um segundo.",
+      "Salte de volta e continue alternando."
+    ],
+    "tips": [
+      "Joelho alinhado com o pé na aterrissagem."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Xz27DudBfSs",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Lateral_Bound/0.jpg",
+    "category": "PLYOMETRIC",
+    "movementPattern": "LUNGE",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "QUADRICEPS",
+      "CALVES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "INTERMEDIATE",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "skipping",
+    "name": "Skipping alto",
+    "description": "Corrida no lugar elevando os joelhos, ótima para aquecimento e cardio.",
+    "instructions": [
+      "Corra no lugar elevando os joelhos até a altura do quadril.",
+      "Movimente os braços junto com as pernas.",
+      "Mantenha o ritmo pelo tempo indicado."
+    ],
+    "tips": [
+      "Aterrisse na ponta dos pés."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=OIe30BhslYM",
+    "imageUrl": null,
+    "category": "CARDIO",
+    "movementPattern": "LOCOMOTION",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [
+      "CORE",
+      "CALVES"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE",
+      "ANKLE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "gato-camelo",
+    "name": "Gato-camelo",
+    "description": "Mobilidade da coluna inteira, alivia tensão nas costas.",
+    "instructions": [
+      "Fique em quatro apoios.",
+      "Arredonde a coluna para cima olhando para o umbigo (gato).",
+      "Depois afunde a coluna olhando para frente (camelo). Alterne devagar."
+    ],
+    "tips": [
+      "Sincronize com a respiração."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=40Y1rukJs4E",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cat_Stretch/0.jpg",
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "rotacao-toracica",
+    "name": "Rotação torácica em quatro apoios",
+    "description": "Melhora a rotação da parte média das costas e a postura.",
+    "instructions": [
+      "Fique em quatro apoios e coloque uma mão atrás da cabeça.",
+      "Gire o tronco levando o cotovelo em direção ao teto.",
+      "Volte levando o cotovelo em direção ao braço de apoio. Troque de lado."
+    ],
+    "tips": [
+      "O quadril fica parado; só a parte de cima gira."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=1NCcTlR17rs",
+    "imageUrl": null,
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "alongamento-flexor-quadril",
+    "name": "Alongamento do flexor do quadril",
+    "description": "Alivia a frente do quadril, encurtada por muito tempo sentado.",
+    "instructions": [
+      "Ajoelhe com uma perna à frente, como no afundo.",
+      "Contraia o glúteo da perna de trás e leve o quadril levemente à frente.",
+      "Segure e troque de lado."
+    ],
+    "tips": [
+      "Não arqueie a lombar; o alongamento é na frente do quadril."
+    ],
+    "videoUrl": "https://www.youtube.com/shorts/jYsfFnmutUg",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Hip_Flexor/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "alongamento-posterior-coxa",
+    "name": "Alongamento de posterior de coxa",
+    "description": "Alonga a parte de trás das coxas.",
+    "instructions": [
+      "Deite de barriga para cima e eleve uma perna estendida.",
+      "Segure atrás da coxa ou use uma toalha no pé.",
+      "Puxe suavemente até sentir o alongamento. Troque de lado."
+    ],
+    "tips": [
+      "Sem dor, apenas tensão leve."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=KUt5agoqlRA",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring_Stretch/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "HAMSTRINGS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "alongamento-peitoral",
+    "name": "Alongamento de peitoral na parede",
+    "description": "Abre o peito e ajuda a corrigir ombros projetados para frente.",
+    "instructions": [
+      "Apoie o antebraço em uma parede ou batente com o cotovelo na altura do ombro.",
+      "Gire o corpo para o lado oposto até sentir o peito alongar.",
+      "Segure e troque de lado."
+    ],
+    "tips": [
+      "Ótimo para quem trabalha no computador."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=wVqivQADUfo",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Chest_And_Front_Of_Shoulder_Stretch/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "CHEST",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "postura-crianca",
+    "name": "Postura da criança",
+    "description": "Relaxa a coluna, os ombros e o quadril.",
+    "instructions": [
+      "Ajoelhe e sente sobre os calcanhares.",
+      "Incline o tronco à frente levando os braços estendidos no chão.",
+      "Relaxe e respire fundo na posição."
+    ],
+    "tips": [
+      "Abra os joelhos se sentir desconforto."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=U179V-QcWOU",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Childs_Pose/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "GLUTES",
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "cobra",
+    "name": "Cobra (extensão de coluna)",
+    "description": "Mobiliza a coluna em extensão e alonga o abdômen.",
+    "instructions": [
+      "Deite de bruços com as mãos ao lado do peito.",
+      "Empurre o chão elevando o peito, mantendo o quadril no chão.",
+      "Suba só até onde for confortável e desça devagar."
+    ],
+    "tips": [
+      "Ombros longe das orelhas."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Goo3SfQqf3k",
+    "imageUrl": null,
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "LOWER_BACK"
+    ],
+    "isTimeBased": false
+  },
+  {
+    "id": "alongamento-gluteo",
+    "name": "Alongamento de glúteo (figura 4)",
+    "description": "Alonga glúteos e quadril, alivia tensão lombar.",
+    "instructions": [
+      "Deite de barriga para cima e cruze um tornozelo sobre o joelho oposto.",
+      "Puxe a perna de baixo em direção ao peito.",
+      "Segure e troque de lado."
+    ],
+    "tips": [
+      "Mantenha a cabeça e os ombros relaxados no chão."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=AYKYKmTsv0w",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_On_The_Knee/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "circulos-quadril",
+    "name": "Círculos de quadril",
+    "description": "Mobilidade articular do quadril, ótima para aquecimento.",
+    "instructions": [
+      "Em pé, mãos na cintura e pés afastados.",
+      "Faça círculos amplos com o quadril.",
+      "Troque o sentido após algumas repetições."
+    ],
+    "tips": [
+      "Movimento lento e amplo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=kxLsW765XYk",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Hip_Circles/0.jpg",
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "GLUTES",
+    "secondaryMuscles": [
+      "CORE"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "mobilidade-tornozelo",
+    "name": "Mobilidade de tornozelo",
+    "description": "Melhora a mobilidade do tornozelo, importante para agachar e correr.",
+    "instructions": [
+      "Sentado ou em pé apoiado, eleve um pé.",
+      "Faça círculos com o tornozelo nos dois sentidos.",
+      "Troque de pé."
+    ],
+    "tips": [
+      "Pode ser feito também com o joelho avançando sobre o pé apoiado na parede."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=JB3XauoefRc",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Ankle_Circles/0.jpg",
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "circulos-bracos",
+    "name": "Círculos de braços",
+    "description": "Aquece e mobiliza os ombros.",
+    "instructions": [
+      "Em pé, estenda os braços para os lados.",
+      "Faça círculos pequenos que vão aumentando.",
+      "Troque o sentido."
+    ],
+    "tips": [
+      "Ombros relaxados, longe das orelhas."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=Auid6uoliAM",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Arm_Circles/0.jpg",
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "alongamento-pescoco",
+    "name": "Alongamento lateral de pescoço",
+    "description": "Alivia a tensão do pescoço e do trapézio.",
+    "instructions": [
+      "Sentado com a coluna reta, incline a cabeça levando a orelha em direção ao ombro.",
+      "Com a mão do mesmo lado, aplique uma pressão leve.",
+      "Segure e troque de lado."
+    ],
+    "tips": [
+      "Mantenha o ombro oposto relaxado e para baixo."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=hsCLJKoYUJs",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Neck_Stretch/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "alongamento-panturrilha",
+    "name": "Alongamento de panturrilha na parede",
+    "description": "Alonga a panturrilha e melhora a mobilidade do tornozelo.",
+    "instructions": [
+      "Apoie as mãos na parede e dê um passo para trás com uma perna.",
+      "Mantenha o calcanhar de trás no chão e a perna estendida.",
+      "Incline o corpo à frente até sentir o alongamento. Troque de lado."
+    ],
+    "tips": [
+      "Dobrar o joelho de trás alonga a parte mais profunda da panturrilha."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=QWxpUV-7Sx8",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Calf_Stretch_Hands_Against_Wall/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "CALVES",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "alongamento-adutores",
+    "name": "Alongamento de adutores (borboleta)",
+    "description": "Alonga a parte interna das coxas e mobiliza o quadril.",
+    "instructions": [
+      "Sente e una as solas dos pés, joelhos para os lados.",
+      "Segure os pés e incline levemente o tronco à frente.",
+      "Deixe os joelhos descerem naturalmente."
+    ],
+    "tips": [
+      "Não force os joelhos com as mãos."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=lmdPqK7QmIE",
+    "imageUrl": null,
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "ADDUCTORS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT",
+      "MAT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "alongamento-quadriceps",
+    "name": "Alongamento de quadríceps em pé",
+    "description": "Alonga a frente da coxa.",
+    "instructions": [
+      "Em pé, apoie-se em uma parede se precisar.",
+      "Dobre um joelho e segure o pé atrás do corpo.",
+      "Puxe suavemente o calcanhar em direção ao glúteo. Troque de lado."
+    ],
+    "tips": [
+      "Joelhos juntos e quadril encaixado."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=xugYzuSgsrs",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Quad_Stretch/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "QUADRICEPS",
+    "secondaryMuscles": [],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [
+      "KNEE"
+    ],
+    "isTimeBased": true
+  },
+  {
+    "id": "alongamento-lateral-tronco",
+    "name": "Alongamento lateral de tronco",
+    "description": "Alonga as laterais do tronco e melhora a mobilidade da coluna.",
+    "instructions": [
+      "Em pé, eleve um braço acima da cabeça.",
+      "Incline o tronco para o lado oposto.",
+      "Segure e troque de lado."
+    ],
+    "tips": [
+      "Não gire o tronco; incline apenas para o lado."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=gxVzDSs5iME",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Lateral_Stretch/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "CORE",
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  },
+  {
+    "id": "deslizamento-parede",
+    "name": "Deslizamento na parede (wall slide)",
+    "description": "Melhora a mobilidade dos ombros e a postura.",
+    "instructions": [
+      "Encoste costas, cabeça e braços na parede, cotovelos a 90° em forma de W.",
+      "Deslize os braços para cima mantendo-os encostados na parede.",
+      "Desça de volta ao W."
+    ],
+    "tips": [
+      "Suba só até onde conseguir manter os braços na parede."
+    ],
+    "videoUrl": "https://www.youtube.com/watch?v=2v-T6Bbj3Hg",
+    "imageUrl": null,
+    "category": "MOBILITY",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "SHOULDERS",
+    "secondaryMuscles": [
+      "BACK"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": false
+  },
+  {
+    "id": "alongamento-peitoral-costas",
+    "name": "Alongamento de costas e ombros",
+    "description": "Alonga a parte média das costas entre as escápulas.",
+    "instructions": [
+      "Em pé, entrelace os dedos e estenda os braços à frente.",
+      "Arredonde a parte alta das costas empurrando as mãos para frente.",
+      "Segure respirando fundo."
+    ],
+    "tips": [
+      "Deixe a cabeça cair levemente entre os braços."
+    ],
+    "videoUrl": "https://www.youtube.com/shorts/t4fkfA8chJI",
+    "imageUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Middle_Back_Stretch/0.jpg",
+    "category": "STRETCHING",
+    "movementPattern": "MOBILITY",
+    "primaryMuscle": "BACK",
+    "secondaryMuscles": [
+      "SHOULDERS"
+    ],
+    "equipment": [
+      "BODYWEIGHT"
+    ],
+    "difficulty": "BEGINNER",
+    "contraindications": [],
+    "isTimeBased": true
+  }
+]
