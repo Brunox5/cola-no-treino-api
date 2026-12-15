@@ -4,6 +4,7 @@ import utc from "dayjs/plugin/utc.js";
 import { NotFoundError } from "../errors/index.js";
 import { WeekDay } from "../generated/prisma/enums.js";
 import { prisma } from "../lib/db.js";
+import { calculateWorkoutStreak } from "../lib/workout-streak.js";
 
 dayjs.extend(utc);
 
@@ -109,11 +110,12 @@ export class GetHomeData {
       consistencyByDay[dateKey] = { workoutDayCompleted, workoutDayStarted };
     }
 
-    const workoutStreak = await this.calculateStreak(
-      workoutPlan.id,
-      workoutPlan.workoutDays,
-      currentDate,
-    );
+    const workoutStreak = await calculateWorkoutStreak({
+      workoutPlanId: workoutPlan.id,
+      workoutDays: workoutPlan.workoutDays,
+      planStartsAt: workoutPlan.startsAt,
+      referenceDate: currentDate,
+    });
 
     return {
       activeWorkoutPlanId: workoutPlan.id,
@@ -130,61 +132,5 @@ export class GetHomeData {
       workoutStreak,
       consistencyByDay,
     };
-  }
-
-  private async calculateStreak(
-    workoutPlanId: string,
-    workoutDays: Array<{
-      weekDay: string;
-      isRest: boolean;
-      sessions: Array<{ startedAt: Date; completedAt: Date | null }>;
-    }>,
-    currentDate: dayjs.Dayjs,
-  ): Promise<number> {
-    const planWeekDays = new Set(workoutDays.map((d) => d.weekDay));
-    const restWeekDays = new Set(
-      workoutDays.filter((d) => d.isRest).map((d) => d.weekDay),
-    );
-
-    const allSessions = await prisma.workoutSession.findMany({
-      where: {
-        workoutDay: { workoutPlanId },
-        completedAt: { not: null },
-      },
-      select: { startedAt: true },
-    });
-
-    const completedDates = new Set(
-      allSessions.map((s) => dayjs.utc(s.startedAt).format("YYYY-MM-DD")),
-    );
-
-    let streak = 0;
-    let day = currentDate;
-
-    for (let i = 0; i < 365; i++) {
-      const weekDay = WEEKDAY_MAP[day.day()];
-
-      if (!planWeekDays.has(weekDay)) {
-        day = day.subtract(1, "day");
-        continue;
-      }
-
-      if (restWeekDays.has(weekDay)) {
-        streak++;
-        day = day.subtract(1, "day");
-        continue;
-      }
-
-      const dateKey = day.format("YYYY-MM-DD");
-      if (completedDates.has(dateKey)) {
-        streak++;
-        day = day.subtract(1, "day");
-        continue;
-      }
-
-      break;
-    }
-
-    return streak;
   }
 }

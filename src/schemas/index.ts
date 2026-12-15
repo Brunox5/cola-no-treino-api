@@ -52,6 +52,15 @@ export const StatsQuerySchema = z.object({
   to: z.iso.date(),
 });
 
+export const StatsCompletedSessionSchema = z.object({
+  id: z.string(),
+  workoutDayName: z.string(),
+  startedAt: z.iso.datetime(),
+  completedAt: z.iso.datetime(),
+  durationInSeconds: z.number(),
+  feeling: z.enum(WorkoutFeeling).nullable(),
+});
+
 export const StatsSchema = z.object({
   workoutStreak: z.number(),
   consistencyByDay: z.record(
@@ -59,6 +68,7 @@ export const StatsSchema = z.object({
     z.object({
       workoutDayCompleted: z.boolean(),
       workoutDayStarted: z.boolean(),
+      completedSessions: z.array(StatsCompletedSessionSchema),
     })
   ),
   completedWorkoutsCount: z.number(),

@@ -2,19 +2,11 @@ import dayjs from "dayjs";
 import utc from "dayjs/plugin/utc.js";
 
 import { NotFoundError } from "../errors/index.js";
+import { WorkoutFeeling } from "../generated/prisma/enums.js";
 import { prisma } from "../lib/db.js";
+import { calculateWorkoutStreak } from "../lib/workout-streak.js";
 
 dayjs.extend(utc);
-
-const WEEKDAY_MAP: Record<number, string> = {
-  0: "SUNDAY",
-  1: "MONDAY",
-  2: "TUESDAY",
-  3: "WEDNESDAY",
-  4: "THURSDAY",
-  5: "FRIDAY",
-  6: "SATURDAY",
-};
 
 interface InputDto {
   userId: string;
@@ -22,19 +14,57 @@ interface InputDto {
   to: string;
 }
 
+interface CompletedSessionDto {
+  id: string;
+  workoutDayName: string;
+  startedAt: string;
+  completedAt: string;
+  durationInSeconds: number;
+  feeling: WorkoutFeeling | null;
+}
+
+interface DayConsistencyDto {
+  workoutDayCompleted: boolean;
+  workoutDayStarted: boolean;
+  completedSessions: CompletedSessionDto[];
+}
+
 interface OutputDto {
   workoutStreak: number;
-  consistencyByDay: Record<
-    string,
-    {
-      workoutDayCompleted: boolean;
-      workoutDayStarted: boolean;
-    }
-  >;
+  consistencyByDay: Record<string, DayConsistencyDto>;
   completedWorkoutsCount: number;
   conclusionRate: number;
   totalTimeInSeconds: number;
 }
+
+interface SessionRecord {
+  id: string;
+  workoutDay: { name: string };
+  startedAt: Date;
+  completedAt: Date | null;
+  feeling: WorkoutFeeling | null;
+}
+
+const isBetterSession = (candidate: SessionRecord, current: SessionRecord) => {
+  const candidateHasFeeling = candidate.feeling !== null;
+  const currentHasFeeling = current.feeling !== null;
+
+  if (candidateHasFeeling !== currentHasFeeling) return candidateHasFeeling;
+
+  return candidate.completedAt!.getTime() > current.completedAt!.getTime();
+};
+
+const toCompletedSessionDto = (session: SessionRecord): CompletedSessionDto => ({
+  id: session.id,
+  workoutDayName: session.workoutDay.name,
+  startedAt: session.startedAt.toISOString(),
+  completedAt: session.completedAt!.toISOString(),
+  durationInSeconds: Math.max(
+    dayjs.utc(session.completedAt).diff(session.startedAt, "second"),
+    0
+  ),
+  feeling: session.feeling,
+});
 
 export class GetStats {
   async execute(dto: InputDto): Promise<OutputDto> {
@@ -64,12 +94,14 @@ export class GetStats {
           lte: toDate.toDate(),
         },
       },
+      include: {
+        workoutDay: { select: { name: true } },
+      },
+      orderBy: { startedAt: "asc" },
     });
 
-    const consistencyByDay: Record<
-      string,
-      { workoutDayCompleted: boolean; workoutDayStarted: boolean }
-    > = {};
+    const consistencyByDay: Record<string, DayConsistencyDto> = {};
+    const bestCompletedSessionByDay = new Map<string, SessionRecord>();
 
     sessions.forEach((session) => {
       const dateKey = dayjs.utc(session.startedAt).format("YYYY-MM-DD");
@@ -78,32 +110,46 @@ export class GetStats {
         consistencyByDay[dateKey] = {
           workoutDayCompleted: false,
           workoutDayStarted: false,
+          completedSessions: [],
         };
       }
 
       consistencyByDay[dateKey].workoutDayStarted = true;
 
-      if (session.completedAt !== null) {
-        consistencyByDay[dateKey].workoutDayCompleted = true;
+      if (session.completedAt === null) return;
+
+      const current = bestCompletedSessionByDay.get(dateKey);
+      if (!current || isBetterSession(session, current)) {
+        bestCompletedSessionByDay.set(dateKey, session);
       }
     });
 
-    const completedSessions = sessions.filter((s) => s.completedAt !== null);
+    const completedSessions: CompletedSessionDto[] = [];
+
+    bestCompletedSessionByDay.forEach((session, dateKey) => {
+      const completedSession = toCompletedSessionDto(session);
+      consistencyByDay[dateKey].workoutDayCompleted = true;
+      consistencyByDay[dateKey].completedSessions.push(completedSession);
+      completedSessions.push(completedSession);
+    });
+
     const completedWorkoutsCount = completedSessions.length;
+    const startedDaysCount = Object.keys(consistencyByDay).length;
     const conclusionRate =
-      sessions.length > 0 ? completedWorkoutsCount / sessions.length : 0;
+      startedDaysCount > 0 ? completedWorkoutsCount / startedDaysCount : 0;
 
-    const totalTimeInSeconds = completedSessions.reduce((total, session) => {
-      const start = dayjs.utc(session.startedAt);
-      const end = dayjs.utc(session.completedAt!);
-      return total + end.diff(start, "second");
-    }, 0);
-
-    const workoutStreak = await this.calculateStreak(
-      workoutPlan.id,
-      workoutPlan.workoutDays,
-      toDate
+    const totalTimeInSeconds = completedSessions.reduce(
+      (total, session) => total + session.durationInSeconds,
+      0
     );
+
+    const now = dayjs.utc();
+    const workoutStreak = await calculateWorkoutStreak({
+      workoutPlanId: workoutPlan.id,
+      workoutDays: workoutPlan.workoutDays,
+      planStartsAt: workoutPlan.startsAt,
+      referenceDate: now.isBefore(toDate) ? now : toDate,
+    });
 
     return {
       workoutStreak,
@@ -112,59 +158,5 @@ export class GetStats {
       conclusionRate,
       totalTimeInSeconds,
     };
-  }
-
-  private async calculateStreak(
-    workoutPlanId: string,
-    workoutDays: Array<{
-      weekDay: string;
-      isRest: boolean;
-    }>,
-    currentDate: dayjs.Dayjs
-  ): Promise<number> {
-    const planWeekDays = new Set(workoutDays.map((d) => d.weekDay));
-    const restWeekDays = new Set(
-      workoutDays.filter((d) => d.isRest).map((d) => d.weekDay)
-    );
-
-    const allSessions = await prisma.workoutSession.findMany({
-      where: {
-        workoutDay: { workoutPlanId },
-        completedAt: { not: null },
-      },
-      select: { startedAt: true },
-    });
-
-    const completedDates = new Set(
-      allSessions.map((s) => dayjs.utc(s.startedAt).format("YYYY-MM-DD"))
-    );
-
-    let streak = 0;
-    let day = currentDate;
-
-    for (let i = 0; i < 365; i++) {
-      const weekDay = WEEKDAY_MAP[day.day()];
-
-      if (!planWeekDays.has(weekDay)) {
-        day = day.subtract(1, "day");
-        continue;
-      }
-
-      if (restWeekDays.has(weekDay)) {
-        day = day.subtract(1, "day");
-        continue;
-      }
-
-      const dateKey = day.format("YYYY-MM-DD");
-      if (completedDates.has(dateKey)) {
-        streak++;
-        day = day.subtract(1, "day");
-        continue;
-      }
-
-      break;
-    }
-
-    return streak;
   }
 }
