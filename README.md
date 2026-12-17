@@ -22,6 +22,7 @@
 ## Sumário
 
 - [Sobre o projeto](#sobre-o-projeto)
+- [Projeto de estudo](#projeto-de-estudo)
 - [Arquitetura](#arquitetura)
 - [Como o plano de treino é gerado](#como-o-plano-de-treino-é-gerado)
 - [Modelo de dados](#modelo-de-dados)
@@ -46,6 +47,23 @@ A API sustenta o aplicativo Cola no Treino, voltado a quem está começando a tr
 
 Toda a documentação dos endpoints é gerada a partir dos schemas Zod e fica disponível em
 `/docs` (interface Scalar) e em `/swagger.json` (OpenAPI).
+
+## Projeto de estudo
+
+O Cola no Treino foi feito **com fins de estudo**. A base veio do bootcamp Full Stack Club, e o objetivo
+foi conhecer e se atualizar em ferramentas e versões recentes do ecossistema Node, aplicando todas elas em
+um produto completo, com API, banco de dados e frontend.
+
+Ferramentas e tecnologias exploradas nesta API:
+
+- **Fastify 5** com tipagem de ponta a ponta a partir de schemas **Zod 4**.
+- **Prisma 7** com PostgreSQL 16: modelagem, migrations e seed de um catálogo de exercícios.
+- **Better Auth** com Google OAuth: sessão por cookie e proteção das rotas de dados.
+- **Scalar** e OpenAPI: documentação gerada a partir dos próprios schemas.
+- **Vercel AI SDK** com Gemini: rota opcional de chat com assistente de treino.
+- **TypeScript** estrito, **pnpm**, **dayjs** e **Docker Compose** para o banco local.
+
+O app que consome esta API está em [cola-no-treino-web](https://github.com/Brunox5/cola-no-treino-web).
 
 ## Arquitetura
 
@@ -286,7 +304,3 @@ src/
 [LinkedIn](https://www.linkedin.com/in/bruno-ribeiro-8a861a13b/) ·
 [GitHub](https://github.com/Brunox5) ·
 [brunoribeirox5@gmail.com](mailto:brunoribeirox5@gmail.com)
-
-O ponto de partida do projeto foi o bootcamp Full Stack Club. A partir dele foram desenvolvidos o
-gerador de planos com catálogo de exercícios, o onboarding, a avaliação dos treinos e as regras de
-ocorrência por dia da semana.
